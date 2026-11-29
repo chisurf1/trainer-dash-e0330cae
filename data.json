@@ -1,7 +1,7 @@
 {
-  "date": "2026-11-28",
-  "challenge": "NYC city day: no gym or dumbbells, so make walking the workout — a long easy city walk plus a short hotel-room bodyweight set. Recovery has been yellow (42–50%) with a short night Thursday, so keep it conversational pace; flight home tomorrow.",
-  "constraint": "In New York today; dry and partly sunny, high near 47°F, breezy late morning; dinner at Galileo 8 PM; flight to Chicago tomorrow 10 AM",
+  "date": "2026-11-29",
+  "challenge": "Travel day home from New York (10 AM LGA flight to Chicago): keep it light. Move in the terminal, then an easy walk and a short Total Gym and pushup set once you're home. Recovery has been yellow (43–50%) with a short night Friday, and rain is likely in New Buffalo all afternoon, so dumbbells are optional.",
+  "constraint": "Flight UA 1310 LGA→Chicago at 10 AM; New Buffalo light rain most of the afternoon, mid-40s°F, windier this evening",
   "whoop": {
     "recovery": null,
     "sleep": null,
@@ -9,11 +9,11 @@
   },
   "notes": "",
   "items": [
-    "Easy 45–60 min city walk, late morning to midafternoon (dry, mid-40s; bring a jacket)",
-    "Pushups 2x10 (hotel room)",
-    "Bodyweight squats 2x15 (hotel room)",
-    "Reverse lunges 2x8 each leg, bodyweight (hotel room)",
-    "Plank 2x30 sec (optional)",
-    "10 min hip and calf stretching before bed (optional)"
+    "Walk the terminal 10–15 min before boarding instead of sitting",
+    "Easy 20–30 min walk once home (between showers, or two 15-min walks)",
+    "Total Gym squat 2x12",
+    "Pushups 2x10",
+    "DB curl 2x10 @ 10 lb (optional)",
+    "10 min hip, calf and back stretching after the flight (optional)"
   ]
 }

@@ -3,9 +3,9 @@
   "challenge": "Back home after the NYC trip: a fresh-week upper-body day. Total Gym pull and press, pushups, and a light dumbbell upper block, plus a brisk walk. It's dry but cold (upper 30s°F) and breezy, so walk after 3 PM when the wind drops to about 10 mph. WHOOP hasn't scored today yet. Recovery had been yellow most of last week and hit 87% Saturday, so keep the effort moderate.",
   "constraint": "New Buffalo: dry, 37–38°F all day, wind 13–14 mph midday easing to ~10 mph after 3 PM",
   "whoop": {
-    "recovery": null,
-    "sleep": null,
-    "strain": null
+    "recovery": 78.0,
+    "sleep": 83.0,
+    "strain": 3.0
   },
   "notes": "",
   "items": [

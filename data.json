@@ -1,7 +1,7 @@
 {
-  "date": "2026-11-29",
-  "challenge": "Travel day home from New York (10 AM LGA flight to Chicago): keep it light. Move in the terminal, then an easy walk and a short Total Gym and pushup set once you're home. Recovery has been yellow (43–50%) with a short night Friday, and rain is likely in New Buffalo all afternoon, so dumbbells are optional.",
-  "constraint": "Flight UA 1310 LGA→Chicago at 10 AM; New Buffalo light rain most of the afternoon, mid-40s°F, windier this evening",
+  "date": "2026-11-30",
+  "challenge": "Back home after the NYC trip: a fresh-week upper-body day. Total Gym pull and press, pushups, and a light dumbbell upper block, plus a brisk walk. It's dry but cold (upper 30s°F) and breezy, so walk after 3 PM when the wind drops to about 10 mph. WHOOP hasn't scored today yet. Recovery had been yellow most of last week and hit 87% Saturday, so keep the effort moderate.",
+  "constraint": "New Buffalo: dry, 37–38°F all day, wind 13–14 mph midday easing to ~10 mph after 3 PM",
   "whoop": {
     "recovery": null,
     "sleep": null,
@@ -9,11 +9,13 @@
   },
   "notes": "",
   "items": [
-    "Walk the terminal 10–15 min before boarding instead of sitting",
-    "Easy 20–30 min walk once home (between showers, or two 15-min walks)",
-    "Total Gym squat 2x12",
+    "Total Gym row 2x12",
+    "Total Gym chest press 2x12",
     "Pushups 2x10",
-    "DB curl 2x10 @ 10 lb (optional)",
-    "10 min hip, calf and back stretching after the flight (optional)"
+    "DB curl 2x12 @ 10 lb",
+    "DB overhead press 2x10 @ 10 lb",
+    "DB lateral raise 2x12 @ 5 lb",
+    "Brisk 30–35 min walk (after 3 PM, when the wind eases)",
+    "DB triceps extension 2x10 @ 10 lb (optional)"
   ]
 }

@@ -1,21 +1,19 @@
 {
-  "date": "2026-11-30",
-  "challenge": "Back home after the NYC trip: a fresh-week upper-body day. Total Gym pull and press, pushups, and a light dumbbell upper block, plus a brisk walk. It's dry but cold (upper 30s°F) and breezy, so walk after 3 PM when the wind drops to about 10 mph. WHOOP hasn't scored today yet. Recovery had been yellow most of last week and hit 87% Saturday, so keep the effort moderate.",
-  "constraint": "New Buffalo: dry, 37–38°F all day, wind 13–14 mph midday easing to ~10 mph after 3 PM",
+  "date": "2026-12-01",
+  "challenge": "Lower-body and walk day after yesterday's upper day. Total Gym squats, pushups and a light dumbbell leg block, plus a brisk walk in the early afternoon, when it's partly sunny, dry and low 40s°F with about a 10 mph wind. WHOOP hasn't scored today yet. Yesterday's recovery was 78% green, so a moderate effort is fine.",
+  "constraint": "New Buffalo: dry, partly sunny, 30°F early rising to 41–43°F 1–4 PM, wind 5–10 mph",
   "whoop": {
-    "recovery": 78.0,
-    "sleep": 83.0,
-    "strain": 3.4
+    "recovery": null,
+    "sleep": null,
+    "strain": null
   },
   "notes": "",
   "items": [
-    "Total Gym row 2x12",
-    "Total Gym chest press 2x12",
+    "Total Gym squat 2x12",
     "Pushups 2x10",
-    "DB curl 2x12 @ 10 lb",
-    "DB overhead press 2x10 @ 10 lb",
-    "DB lateral raise 2x12 @ 5 lb",
-    "Brisk 30–35 min walk (after 3 PM, when the wind eases)",
-    "DB triceps extension 2x10 @ 10 lb (optional)"
+    "DB goblet squat 2x12 @ 12 lb",
+    "DB Romanian deadlift 2x12 @ 15 lb",
+    "Brisk 35–40 min walk (1–4 PM, warmest part of the day)",
+    "DB reverse lunge 2x10 each leg @ 12 lb (optional)"
   ]
 }

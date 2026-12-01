@@ -3,9 +3,9 @@
   "challenge": "Lower-body and walk day after yesterday's upper day. Total Gym squats, pushups and a light dumbbell leg block, plus a brisk walk in the early afternoon, when it's partly sunny, dry and low 40s°F with about a 10 mph wind. WHOOP hasn't scored today yet. Yesterday's recovery was 78% green, so a moderate effort is fine.",
   "constraint": "New Buffalo: dry, partly sunny, 30°F early rising to 41–43°F 1–4 PM, wind 5–10 mph",
   "whoop": {
-    "recovery": null,
-    "sleep": null,
-    "strain": null
+    "recovery": 65.0,
+    "sleep": 83.0,
+    "strain": 2.5
   },
   "notes": "",
   "items": [

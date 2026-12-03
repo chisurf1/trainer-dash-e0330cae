@@ -3,9 +3,9 @@
   "challenge": "Lower-body day after yesterday's upper work and 69 min walk. Total Gym squats plus a light dumbbell leg block, then a brisk walk in the mild early afternoon (overcast, mid 50s°F, light wind). WHOOP hasn't scored today yet, so keep it moderate.",
   "constraint": "New Buffalo: overcast and mild, 47°F early rising to 54–56°F 12–3 PM, wind 6–9 mph, ~20–30% chance of a shower",
   "whoop": {
-    "recovery": null,
-    "sleep": null,
-    "strain": null
+    "recovery": 75.0,
+    "sleep": 81.0,
+    "strain": 0.1
   },
   "notes": "",
   "items": [

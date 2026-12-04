@@ -3,9 +3,9 @@
   "challenge": "Upper-body day after yesterday's legs. Total Gym pull and press, pushups and a light dumbbell upper block, then an easy walk once the rain eases in the afternoon (drizzly, upper 40s to mid 50s°F). WHOOP hasn't scored today yet, so keep it moderate.",
   "constraint": "New Buffalo: overcast and mild, 47°F early rising to 54–56°F 12–3 PM, wind 6–9 mph, ~20–30% chance of a shower",
   "whoop": {
-    "recovery": null,
-    "sleep": null,
-    "strain": null
+    "recovery": 60.0,
+    "sleep": 84.0,
+    "strain": 0.2
   },
   "notes": "",
   "items": [

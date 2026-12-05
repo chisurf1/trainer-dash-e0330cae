@@ -1,21 +1,18 @@
 {
-  "date": "2026-12-04",
-  "challenge": "Upper-body day after yesterday's legs. Total Gym pull and press, pushups and a light dumbbell upper block, then an easy walk once the rain eases in the afternoon (drizzly, upper 40s to mid 50s°F). WHOOP hasn't scored today yet, so keep it moderate.",
+  "date": "2026-12-05",
+  "challenge": "Saturday lower + walk: mild, dry mid 50s — get outside for a brisk 40–45 min walk around 11 AM–1 PM, plus a short lower-body set.",
   "constraint": "New Buffalo: overcast and mild, 47°F early rising to 54–56°F 12–3 PM, wind 6–9 mph, ~20–30% chance of a shower",
   "whoop": {
-    "recovery": 60.0,
-    "sleep": 84.0,
-    "strain": 4.2
+    "recovery": null,
+    "sleep": null,
+    "strain": null
   },
   "notes": "",
   "items": [
-    "Total Gym row 2x12",
-    "Total Gym chest press 2x12",
-    "Pushups 2x10",
-    "DB curl 2x12 @ 10 lb",
-    "DB overhead press 2x10 @ 8 lb",
-    "DB lateral raise 2x12 @ 5 lb",
-    "Walk 30–40 min, best window 3–5 PM as the rain eases",
-    "DB triceps extension 2x12 @ 10 lb (optional)"
+    "Brisk 40–45 min walk (11 AM–1 PM, dry mid 50s)",
+    "Total Gym squat 2x12",
+    "DB goblet squat 2x12 @ 12 lb",
+    "DB Romanian deadlift 2x12 @ 15 lb",
+    "Calf raises 2x15 (optional)"
   ]
 }

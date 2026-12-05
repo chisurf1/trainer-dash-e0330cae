@@ -5,7 +5,7 @@
   "whoop": {
     "recovery": 60.0,
     "sleep": 84.0,
-    "strain": 0.2
+    "strain": 4.2
   },
   "notes": "",
   "items": [

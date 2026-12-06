@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-05",
-  "challenge": "Saturday lower + walk: mild, dry mid 50s — get outside for a brisk 40–45 min walk around 11 AM–1 PM, plus a short lower-body set.",
-  "constraint": "New Buffalo: overcast and mild, 47°F early rising to 54–56°F 12–3 PM, wind 6–9 mph, ~20–30% chance of a shower",
+  "date": "2026-12-06",
+  "challenge": "Sunday indoor upper day: rain most of the day and gusty wind, so stay in for Total Gym, pushups and a light dumbbell upper block. Green recovery the last few scored days, so a normal effort.",
+  "constraint": "New Buffalo: rain likely 8 AM–4 PM (90–100%), 51–54°F, gusts near 30 mph, cooling into the low 40s tonight",
   "whoop": {
     "recovery": null,
     "sleep": null,
@@ -9,10 +9,12 @@
   },
   "notes": "",
   "items": [
-    "Brisk 40–45 min walk (11 AM–1 PM, dry mid 50s)",
-    "Total Gym squat 2x12",
-    "DB goblet squat 2x12 @ 12 lb",
-    "DB Romanian deadlift 2x12 @ 15 lb",
-    "Calf raises 2x15 (optional)"
+    "Total Gym row 2x12",
+    "Total Gym chest press 2x12",
+    "Pushups 2x10",
+    "DB curl 2x12 @ 10 lb",
+    "DB overhead press 2x10 @ 10 lb",
+    "DB lateral raise 2x12 @ 6 lb",
+    "Easy 20 min walk if the rain lets up (optional)"
   ]
 }

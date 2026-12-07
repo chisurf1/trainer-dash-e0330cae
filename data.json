@@ -3,9 +3,9 @@
   "challenge": "Lower body + walk: Total Gym squats, light dumbbell legs, and a brisk 35–40 min walk in the dry afternoon window.",
   "constraint": "New Buffalo: dry and cold, 34–39°F; gusts 20–25 mph this morning easing to ~15 mph by mid-afternoon",
   "whoop": {
-    "recovery": null,
-    "sleep": null,
-    "strain": null
+    "recovery": 92.0,
+    "sleep": 80.0,
+    "strain": 2.6
   },
   "notes": "",
   "items": [

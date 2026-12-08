@@ -1,18 +1,21 @@
 {
-  "date": "2026-12-07",
-  "challenge": "Lower body + walk: Total Gym squats, light dumbbell legs, and a brisk 35–40 min walk in the dry afternoon window.",
-  "constraint": "New Buffalo: dry and cold, 34–39°F; gusts 20–25 mph this morning easing to ~15 mph by mid-afternoon",
+  "date": "2026-12-08",
+  "challenge": "Upper body + sunny walk: Total Gym row and chest press, pushups, light dumbbells, then a brisk 30–40 min walk midday.",
+  "constraint": "Mostly sunny, high near 44°F, SW wind 10–15 mph (gusts to 25); best walk window 12–3 PM.",
   "whoop": {
-    "recovery": 92.0,
-    "sleep": 80.0,
-    "strain": 3.1
+    "recovery": null,
+    "sleep": null,
+    "strain": null
   },
   "notes": "",
   "items": [
-    "Brisk 35–40 min walk, 1–3 PM (dry, upper 30s, bundle up for the wind)",
-    "Total Gym squat 2x12",
-    "DB goblet squat 2x12 @ 12 lb",
-    "DB Romanian deadlift 2x12 @ 15 lb",
-    "DB reverse lunge 2x10 each leg @ 12 lb (optional)"
+    "Total Gym row 2x12",
+    "Total Gym chest press 2x12",
+    "Pushups 2x10",
+    "DB curl 2x12 @ 10 lb",
+    "DB overhead press 2x10 @ 10 lb",
+    "DB triceps extension 2x12 @ 8 lb",
+    "Brisk 30–40 min walk, 12–3 PM",
+    "DB lateral raise 2x12 @ 6 lb (optional)"
   ]
 }

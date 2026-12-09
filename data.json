@@ -1,21 +1,19 @@
 {
-  "date": "2026-12-08",
-  "challenge": "Upper body + sunny walk: Total Gym row and chest press, pushups, light dumbbells, then a brisk 30–40 min walk midday.",
-  "constraint": "Mostly sunny, high near 44°F, SW wind 10–15 mph (gusts to 25); best walk window 12–3 PM.",
+  "date": "2026-12-09",
+  "challenge": "Lower body + sunny walk (yellow recovery, keep it steady): light dumbbell legs, then a brisk 35–45 min walk midday.",
+  "constraint": "Sunny, high near 46°F, light S wind 5–10 mph; best walk window 11 AM–3 PM.",
   "whoop": {
-    "recovery": 98.0,
-    "sleep": 83.0,
-    "strain": 4.2
+    "recovery": 57.0,
+    "sleep": 68.0,
+    "strain": 0.0
   },
   "notes": "",
   "items": [
-    "Total Gym row 2x12",
-    "Total Gym chest press 2x12",
-    "Pushups 2x10",
-    "DB curl 2x12 @ 10 lb",
-    "DB overhead press 2x10 @ 10 lb",
-    "DB triceps extension 2x12 @ 8 lb",
-    "Brisk 30–40 min walk, 12–3 PM",
-    "DB lateral raise 2x12 @ 6 lb (optional)"
+    "DB goblet squat 2x10 @ 12 lb",
+    "DB Romanian deadlift 2x10 @ 12 lb",
+    "DB reverse lunge 2x10 each leg @ 12 lb",
+    "Brisk 35–45 min walk, 11 AM–3 PM",
+    "10 min hip and hamstring stretch",
+    "Pushups 2x10 (optional)"
   ]
 }

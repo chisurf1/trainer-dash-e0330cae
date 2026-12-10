@@ -3,9 +3,9 @@
   "challenge": "Lower body + sunny walk (yellow recovery, keep it steady): light dumbbell legs, then a brisk 35–45 min walk midday.",
   "constraint": "Sunny, high near 46°F, light S wind 5–10 mph; best walk window 11 AM–3 PM.",
   "whoop": {
-    "recovery": 57.0,
-    "sleep": 68.0,
-    "strain": 0.0
+    "recovery": 70.0,
+    "sleep": 90.0,
+    "strain": 2.5
   },
   "notes": "",
   "items": [

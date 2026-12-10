@@ -3,9 +3,9 @@
   "challenge": "Upper body indoors: Total Gym pull and press, pushups and a light dumbbell block, plus a short walk if the wind lets up (overcast, 31→45°F, gusts near 30 mph).",
   "constraint": "Windy and gray: keep the strength work indoors; walk 1–3 PM, the warmest stretch.",
   "whoop": {
-    "recovery": null,
-    "sleep": null,
-    "strain": null
+    "recovery": 98.0,
+    "sleep": 92.0,
+    "strain": 6.4
   },
   "notes": "",
   "items": [

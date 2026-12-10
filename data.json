@@ -1,19 +1,20 @@
 {
-  "date": "2026-12-09",
-  "challenge": "Lower body + sunny walk (yellow recovery, keep it steady): light dumbbell legs, then a brisk 35–45 min walk midday.",
-  "constraint": "Sunny, high near 46°F, light S wind 5–10 mph; best walk window 11 AM–3 PM.",
+  "date": "2026-12-10",
+  "challenge": "Upper body indoors: Total Gym pull and press, pushups and a light dumbbell block, plus a short walk if the wind lets up (overcast, 31→45°F, gusts near 30 mph).",
+  "constraint": "Windy and gray: keep the strength work indoors; walk 1–3 PM, the warmest stretch.",
   "whoop": {
-    "recovery": 70.0,
-    "sleep": 90.0,
-    "strain": 2.5
+    "recovery": null,
+    "sleep": null,
+    "strain": null
   },
   "notes": "",
   "items": [
-    "DB goblet squat 2x10 @ 12 lb",
-    "DB Romanian deadlift 2x10 @ 12 lb",
-    "DB reverse lunge 2x10 each leg @ 12 lb",
-    "Brisk 35–45 min walk, 11 AM–3 PM",
-    "10 min hip and hamstring stretch",
-    "Pushups 2x10 (optional)"
+    "Total Gym row 2x12",
+    "Total Gym chest press 2x12",
+    "Pushups 2x10",
+    "DB bent-over row 2x12 @ 12 lb",
+    "DB overhead press 2x10 @ 10 lb",
+    "DB curl 2x12 @ 10 lb",
+    "Brisk 20–30 min walk, 1–3 PM (optional if gusty)"
   ]
 }

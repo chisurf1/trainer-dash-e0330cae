@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-11",
-  "challenge": "Legs + sunny walk: 12 lb dumbbell lower block, then a brisk 40-min walk in the sun (41°F, light west wind).",
+  "date": "2026-12-12",
+  "challenge": "Upper body + mild sunny walk/jog: Total Gym pull and press, pushups and a light dumbbell upper block, then make the most of 55°F sun with a 40-min walk with easy jog pickups (breezy, 15–20 mph).",
   "constraint": "Windy and gray: keep the strength work indoors; walk 1–3 PM, the warmest stretch.",
   "whoop": {
     "recovery": null,
@@ -9,11 +9,14 @@
   },
   "notes": "",
   "items": [
-    "DB goblet squat 2x12 @ 12 lb",
-    "DB Romanian deadlift 2x12 @ 12 lb",
-    "DB reverse lunge 2x10/leg @ 12 lb",
-    "Brisk 40-min walk, 11 AM–3 PM (sunny, ~41°F)",
-    "6 x 1-min easy jog pickups during the walk (optional)",
-    "10 min hip and hamstring stretch"
+    "Total Gym row 2x12",
+    "Total Gym chest press 2x12",
+    "Pushups 2x10",
+    "DB overhead press 2x10 @ 10 lb",
+    "DB curl 2x12 @ 10 lb",
+    "DB triceps extension 2x12 @ 8 lb",
+    "DB lateral raise 2x12 @ 6 lb (optional)",
+    "Brisk 40-min walk, 11 AM–3 PM (mostly sunny, ~55°F, breezy)",
+    "6 x 1-min easy jog pickups during the walk (optional)"
   ]
 }

@@ -1,20 +1,21 @@
 {
-  "date": "2026-12-13",
-  "challenge": "Lower body + dry Sunday walk: a light dumbbell leg block, then a brisk 40-min walk with optional jog pickups while it's dry (high ~41°F, ~12 mph wind). Recovery 69%, so push steady.",
-  "constraint": "Rain and strong gusts (to ~49 mph) move in tonight: get the walk done 11 AM–3 PM; legs today since yesterday was upper.",
+  "date": "2026-12-14",
+  "challenge": "Yellow-recovery Monday: easy upper body indoors (Total Gym, pushups, light dumbbells), plus an optional easy walk before the snow starts around noon.",
+  "constraint": "Heavy snow from about noon, 34–39°F; keep it easy, recovery 39%.",
   "whoop": {
-    "recovery": 69.0,
-    "sleep": 80.0,
-    "strain": 4.1
+    "recovery": 39.0,
+    "sleep": 76.0,
+    "strain": 0.3
   },
   "notes": "",
   "items": [
-    "DB goblet squat 2x12 @ 12 lb",
-    "DB Romanian deadlift 2x12 @ 12 lb",
-    "DB reverse lunge 2x10/leg @ 12 lb",
-    "Brisk 40-min walk, 11 AM–3 PM (dry, 37–41°F, ~12 mph wind)",
-    "6 x 1-min easy jog pickups during the walk (optional)",
-    "10 min hip and hamstring stretch",
-    "Pushups 2x10 (optional)"
+    "Total Gym row 2x10 (easy pace)",
+    "Total Gym chest press 2x10",
+    "Pushups 2x8",
+    "DB curl 2x10 @ 8 lb",
+    "DB lateral raise 2x10 @ 5 lb",
+    "DB triceps extension 2x10 @ 8 lb",
+    "Easy 20–30 min walk before noon, ahead of the snow (optional)",
+    "10 min mobility stretch"
   ]
 }

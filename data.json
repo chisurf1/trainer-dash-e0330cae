@@ -1,21 +1,19 @@
 {
-  "date": "2026-12-14",
-  "challenge": "Yellow-recovery Monday: easy upper body indoors (Total Gym, pushups, light dumbbells), plus an optional easy walk before the snow starts around noon.",
-  "constraint": "Heavy snow from about noon, 34–39°F; keep it easy, recovery 39%.",
+  "date": "2026-12-15",
+  "challenge": "Lower-body Tuesday: light dumbbell legs indoors, then an easy walk once the morning snow showers clear.",
+  "constraint": "Snow showers before 1 PM, high near 36°F; WHOOP needs a reconnect, so keep it moderate after yesterday's yellow recovery.",
   "whoop": {
-    "recovery": 41.0,
-    "sleep": 90.0,
-    "strain": 4.1
+    "recovery": null,
+    "sleep": null,
+    "strain": null
   },
   "notes": "",
   "items": [
-    "Total Gym row 2x10 (easy pace)",
-    "Total Gym chest press 2x10",
-    "Pushups 2x8",
-    "DB curl 2x10 @ 8 lb",
-    "DB lateral raise 2x10 @ 5 lb",
-    "DB triceps extension 2x10 @ 8 lb",
-    "Easy 20–30 min walk before noon, ahead of the snow (optional)",
+    "DB goblet squat 2x12 @ 12 lb",
+    "DB Romanian deadlift 2x12 @ 15 lb",
+    "DB reverse lunge 2x10 per leg @ 12 lb",
+    "Easy 30–40 min walk after 1 PM, once the snow showers end (watch footing)",
+    "Plank 2x30 sec (optional)",
     "10 min mobility stretch"
   ]
 }

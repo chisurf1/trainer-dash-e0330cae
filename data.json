@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-15",
-  "challenge": "Lower-body Tuesday: light dumbbell legs indoors, then an easy walk once the morning snow showers clear.",
-  "constraint": "Snow showers before 1 PM, high near 36°F; WHOOP needs a reconnect, so keep it moderate after yesterday's yellow recovery.",
+  "date": "2026-12-16",
+  "challenge": "Sunny Wednesday: get the best walk of the week in before Thursday's snow, then a moderate upper-body block on the Total Gym and dumbbells.",
+  "constraint": "Sunny, high near 33°F, SW wind ~10 mph; snow likely Thursday morning. WHOOP needs a reconnect, so keep effort moderate.",
   "whoop": {
     "recovery": null,
     "sleep": null,
@@ -9,11 +9,14 @@
   },
   "notes": "",
   "items": [
-    "DB goblet squat 2x12 @ 12 lb",
-    "DB Romanian deadlift 2x12 @ 15 lb",
-    "DB reverse lunge 2x10 per leg @ 12 lb",
-    "Easy 30–40 min walk after 1 PM, once the snow showers end (watch footing)",
-    "Plank 2x30 sec (optional)",
+    "Brisk 40 min walk in the sun, 11 AM–2 PM",
+    "Total Gym row 2x12",
+    "Total Gym chest press 2x12",
+    "Pushups 2x10",
+    "DB bent-over row 2x12 @ 12 lb",
+    "DB overhead press 2x10 @ 10 lb",
+    "DB curl 2x12 @ 10 lb",
+    "6x1-min easy jog pickups during the walk (optional)",
     "10 min mobility stretch"
   ]
 }

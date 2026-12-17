@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-16",
-  "challenge": "Sunny Wednesday: get the best walk of the week in before Thursday's snow, then a moderate upper-body block on the Total Gym and dumbbells.",
-  "constraint": "Sunny, high near 33°F, SW wind ~10 mph; snow likely Thursday morning. WHOOP needs a reconnect, so keep effort moderate.",
+  "date": "2026-12-17",
+  "challenge": "Snowy Thursday: stay indoors for a moderate lower-body day on the Total Gym and dumbbells to balance yesterday's upper-body work.",
+  "constraint": "Snow this morning, then rain/snow 1–5 PM, high near 38°F, gusty SW wind. WHOOP needs a reconnect, so keep effort moderate.",
   "whoop": {
     "recovery": null,
     "sleep": null,
@@ -9,14 +9,13 @@
   },
   "notes": "",
   "items": [
-    "Brisk 40 min walk in the sun, 11 AM–2 PM",
-    "Total Gym row 2x12",
-    "Total Gym chest press 2x12",
+    "Total Gym squat 2x12",
+    "DB goblet squat 2x12 @ 12 lb",
+    "DB Romanian deadlift 2x12 @ 12 lb",
+    "DB reverse lunge 2x10/leg @ 12 lb",
+    "Total Gym hamstring curl 2x10",
     "Pushups 2x10",
-    "DB bent-over row 2x12 @ 12 lb",
-    "DB overhead press 2x10 @ 10 lb",
-    "DB curl 2x12 @ 10 lb",
-    "6x1-min easy jog pickups during the walk (optional)",
-    "10 min mobility stretch"
+    "Short walk if the rain/snow lets up after 5 PM, 20 min (optional)",
+    "10 min hip/hamstring stretch"
   ]
 }

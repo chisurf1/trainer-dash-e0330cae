@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-17",
-  "challenge": "Snowy Thursday: stay indoors for a moderate lower-body day on the Total Gym and dumbbells to balance yesterday's upper-body work.",
-  "constraint": "Snow this morning, then rain/snow 1–5 PM, high near 38°F, gusty SW wind. WHOOP needs a reconnect, so keep effort moderate.",
+  "date": "2026-12-18",
+  "challenge": "Dry, chilly Friday: upper-body Total Gym, pushups and light dumbbells to balance yesterday's lower-body work, plus a brisk 30-min outdoor walk.",
+  "constraint": "Overcast and dry (3% precip), mid-30s (high ~35°F), breezy ~15 mph wind in New Buffalo. WHOOP needs a reconnect, so keep effort moderate.",
   "whoop": {
     "recovery": null,
     "sleep": null,
@@ -9,13 +9,14 @@
   },
   "notes": "",
   "items": [
-    "Total Gym squat 2x12",
-    "DB goblet squat 2x12 @ 12 lb",
-    "DB Romanian deadlift 2x12 @ 12 lb",
-    "DB reverse lunge 2x10/leg @ 12 lb",
-    "Total Gym hamstring curl 2x10",
+    "Brisk 30 min outdoor walk (midday, dry ~35°F)",
+    "Total Gym row 2x12",
+    "Total Gym chest press 2x12",
     "Pushups 2x10",
-    "Short walk if the rain/snow lets up after 5 PM, 20 min (optional)",
-    "10 min hip/hamstring stretch"
+    "DB overhead press 2x10 @ 10 lb",
+    "DB bicep curl 2x12 @ 10 lb",
+    "DB lateral raise 2x10 @ 6 lb",
+    "Easy jog pickups 5x1 min on walk (optional)",
+    "10 min shoulder and hip stretch"
   ]
 }

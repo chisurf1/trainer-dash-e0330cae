@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-18",
-  "challenge": "Dry, chilly Friday: upper-body Total Gym, pushups and light dumbbells to balance yesterday's lower-body work, plus a brisk 30-min outdoor walk.",
-  "constraint": "Overcast and dry (3% precip), mid-30s (high ~35°F), breezy ~15 mph wind in New Buffalo. WHOOP needs a reconnect, so keep effort moderate.",
+  "date": "2026-12-19",
+  "challenge": "Dry, breezy Saturday: brisk 35-min outdoor walk plus a moderate lower-body dumbbell block to balance yesterday's upper-body work.",
+  "constraint": "Mostly cloudy and dry, high near 36°F, breezy south wind 5–20 mph (gusts up to 35 mph) in New Buffalo. WHOOP needs a reconnect, so keep effort moderate.",
   "whoop": {
     "recovery": null,
     "sleep": null,
@@ -9,14 +9,13 @@
   },
   "notes": "",
   "items": [
-    "Brisk 30 min outdoor walk (midday, dry ~35°F)",
-    "Total Gym row 2x12",
-    "Total Gym chest press 2x12",
-    "Pushups 2x10",
-    "DB overhead press 2x10 @ 10 lb",
-    "DB bicep curl 2x12 @ 10 lb",
-    "DB lateral raise 2x10 @ 6 lb",
-    "Easy jog pickups 5x1 min on walk (optional)",
-    "10 min shoulder and hip stretch"
+    "Brisk 35 min outdoor walk (midday, dry ~36°F, windbreaker for gusts)",
+    "DB goblet squat 2x12 @ 12 lb",
+    "DB Romanian deadlift 2x12 @ 15 lb",
+    "DB reverse lunge 2x10/leg @ 12 lb",
+    "DB standing calf raise 2x12 @ 15 lb",
+    "Easy jog pickups 6x1 min on walk (optional)",
+    "Plank 2x30 sec (optional)",
+    "10 min hip and hamstring stretch"
   ]
 }

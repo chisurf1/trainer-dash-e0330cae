@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-22",
-  "challenge": "Mild, breezy Tuesday (mid-50s°F): Total Gym, pushups and light upper-body dumbbells, plus a brisk 30-min walk before tonight's rain.",
-  "constraint": "Mostly cloudy, high mid-50s°F, south wind around 15 mph with gusts to 25 in New Buffalo; rain likely tonight. WHOOP needs a reconnect, so keep effort moderate.",
+  "date": "2026-12-23",
+  "challenge": "Mild, wet Wednesday (high near 58°F): brisk 25–30 min walk in the drier noon to 3 PM window, plus an easy lower-body dumbbell block.",
+  "constraint": "Rain likely this morning and again from late afternoon in New Buffalo, with gusts to 35 mph; walk indoors if it's pouring. Colder and very windy tonight. WHOOP needs a reconnect, so keep effort moderate.",
   "whoop": {
     "recovery": null,
     "sleep": null,
@@ -9,14 +9,11 @@
   },
   "notes": "",
   "items": [
-    "Brisk 30 min outdoor walk (daytime, before tonight's rain)",
-    "Total Gym row 2x12",
-    "Total Gym chest press 2x12",
-    "Pushups 2x10",
-    "DB overhead press 2x10 @ 10 lb",
-    "DB curl 2x12 @ 10 lb",
-    "DB triceps extension 2x10 @ 8 lb",
-    "DB lateral raise 2x10 @ 6 lb (optional)",
-    "10 min chest, shoulder and calf stretch"
+    "Brisk 25–30 min walk (noon to 3 PM looks driest; indoors if it's pouring)",
+    "Total Gym squat 2x12",
+    "DB goblet squat 2x12 @ 12 lb",
+    "DB Romanian deadlift 2x12 @ 12 lb",
+    "DB reverse lunge 2x10 each side @ 12 lb (optional)",
+    "10 min hip, hamstring and calf stretch"
   ]
 }

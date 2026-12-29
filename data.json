@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-28",
-  "challenge": "Sunny, cold Monday (high ~40°F): upper-body day with a brisk midday walk, Total Gym pull and press, pushups, light dumbbell arms and shoulders, then a stretch. Traveling? Just the walk, pushups and stretch.",
-  "constraint": "Clear and calm in New Buffalo, clouds build after 3 PM with a small chance of evening showers. Traveling today? Just do the walk, pushups and stretch. WHOOP needs a reconnect, so keep effort moderate.",
+  "date": "2026-12-29",
+  "challenge": "Lower-body + walk day: brisk 30–35 min walk in dry, foggy ~38°F, plus light lower-body dumbbells and a stretch. Upper body rests after yesterday.",
+  "constraint": "WHOOP needs a quick reconnect from Douglas's phone — no recovery/sleep/strain today.",
   "whoop": {
     "recovery": null,
     "sleep": null,
@@ -9,14 +9,12 @@
   },
   "notes": "WHOOP needs a quick reconnect, so no recovery/sleep/strain today.",
   "items": [
-    "Brisk 30 min walk, noon–3 PM ET (sunny, ~38–40°F; or treadmill/indoor)",
-    "Total Gym row 2x12",
-    "Total Gym chest press 2x12",
-    "Pushups 2x10",
-    "DB overhead press 2x10 @ 10 lb",
-    "DB curl 2x12 @ 10 lb",
-    "DB triceps extension 2x10 @ 8 lb",
-    "DB lateral raise 2x10 @ 6 lb (optional)",
-    "10 min stretch"
+    "Brisk walk 30–35 min (midday)",
+    "Easy run/walk intervals instead of part of the walk (optional)",
+    "DB goblet squat 2x12 @ 12 lb",
+    "DB Romanian deadlift 2x12 @ 15 lb",
+    "DB reverse lunge 2x10/leg @ 12 lb",
+    "Glute bridge 2x15 (optional)",
+    "Stretch 10 min"
   ]
 }

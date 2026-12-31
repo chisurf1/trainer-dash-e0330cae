@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-30",
-  "challenge": "Cold, calm Wednesday (~41°F, sun by afternoon): brisk walk plus an upper-body day after yesterday's legs. If traveling: walk, pushups and stretch.",
+  "date": "2026-12-31",
+  "challenge": "Partly sunny New Year's Eve, high ~42°F, breezy S wind: lower-body day after yesterday's upper — 35 min walk with a few easy jog intervals (late morning–early afternoon), DB goblet squat, Romanian deadlift and reverse lunge, plus a plank and 10-min stretch.",
   "constraint": "WHOOP needs a quick reconnect from Douglas's phone — no recovery/sleep/strain today.",
   "whoop": {
     "recovery": null,
@@ -9,14 +9,12 @@
   },
   "notes": "WHOOP needs a quick reconnect from your phone, so no recovery/sleep/strain today.",
   "items": [
-    "Brisk 30 min walk (1–4 PM, sunniest/warmest window)",
-    "Total Gym row 2x12",
-    "Total Gym chest press 2x12",
-    "Pushups 2x10",
-    "DB overhead press 2x10 @ 10 lb",
-    "DB curl 2x12 @ 10 lb",
-    "DB triceps extension 2x10 @ 8 lb",
-    "DB lateral raise 2x10 @ 6 lb (optional)",
+    "Walk 35 min with 4x1 min easy jog intervals (late morning–early afternoon)",
+    "DB goblet squat 2x12 @ 15 lb",
+    "DB Romanian deadlift 2x12 @ 15 lb",
+    "DB reverse lunge 2x10/leg @ 12 lb",
+    "Plank 2x30 sec",
+    "Pushups 2x10 (optional)",
     "10 min stretch"
   ]
 }

@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-31",
-  "challenge": "Partly sunny New Year's Eve, high ~42°F, breezy S wind: lower-body day after yesterday's upper — 35 min walk with a few easy jog intervals (late morning–early afternoon), DB goblet squat, Romanian deadlift and reverse lunge, plus a plank and 10-min stretch.",
+  "date": "2027-01-01",
+  "challenge": "Travel mode, St. John: New Year's Day bodyweight circuit plus a cool-hours beach walk; hydrate and skip the midday sun.",
   "constraint": "WHOOP needs a quick reconnect from Douglas's phone — no recovery/sleep/strain today.",
   "whoop": {
     "recovery": null,
@@ -9,12 +9,13 @@
   },
   "notes": "WHOOP needs a quick reconnect from your phone, so no recovery/sleep/strain today.",
   "items": [
-    "Walk 35 min with 4x1 min easy jog intervals (late morning–early afternoon)",
-    "DB goblet squat 2x12 @ 15 lb",
-    "DB Romanian deadlift 2x12 @ 15 lb",
-    "DB reverse lunge 2x10/leg @ 12 lb",
-    "Plank 2x30 sec",
-    "Pushups 2x10 (optional)",
+    "Beach or trail walk 40 min before 9 AM or after 4 PM (bring water)",
+    "Pushups 3x10",
+    "Bodyweight squats 3x15",
+    "Reverse lunges 2x10/leg",
+    "Plank 3x30 sec",
+    "Glute bridges 2x15",
+    "Easy swim or snorkel 20 min (optional)",
     "10 min stretch"
   ]
 }
